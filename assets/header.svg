@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <radialGradient id="eye" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fef08a"/>
+      <stop offset="0.45" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#7c2d12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" opacity="0.035"/>
+    </pattern>
+    <style>
+      .blink { animation: blink 6s infinite; transform-origin: center; transform-box: fill-box; }
+      @keyframes blink { 0%,44%,50%,100% { transform: scaleY(1); } 47% { transform: scaleY(0.08); } }
+      .glitch { animation: glitch 4s infinite steps(1); }
+      @keyframes glitch { 0%,92%,100% { transform: translate(0,0); opacity: 1; }
+        93% { transform: translate(-4px,1px); opacity: .8; } 95% { transform: translate(4px,-1px); } 97% { transform: translate(-2px,0); opacity: .9; } }
+      .flicker { animation: flicker 3s infinite; }
+      @keyframes flicker { 0%,100% { opacity: .9 } 50% { opacity: .55 } }
+      .cursor { animation: cur 1s infinite steps(1); }
+      @keyframes cur { 0%,50% { opacity: 1 } 51%,100% { opacity: 0 } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" fill="#030409"/>
+
+  <!-- tiger eyes in the dark -->
+  <g filter="url(#glow)" class="flicker">
+    <g class="blink">
+      <ellipse cx="930" cy="125" rx="58" ry="26" fill="url(#eye)"/>
+      <ellipse cx="930" cy="125" rx="6" ry="22" fill="#030409"/>
+    </g>
+    <g class="blink">
+      <ellipse cx="1080" cy="125" rx="58" ry="26" fill="url(#eye)"/>
+      <ellipse cx="1080" cy="125" rx="6" ry="22" fill="#030409"/>
+    </g>
+  </g>
+  <!-- stripes -->
+  <g stroke="#f59e0b" stroke-width="3" opacity="0.18" fill="none">
+    <path d="M860 40 q40 30 20 70"/><path d="M1150 40 q-40 30 -20 70"/>
+    <path d="M840 200 q50 -10 80 40"/><path d="M1170 200 q-50 -10 -80 40"/>
+    <path d="M1005 20 v60"/>
+  </g>
+
+  <g class="glitch">
+    <text x="60" y="140" font-family="Consolas, 'Courier New', monospace" font-size="64" font-weight="700" fill="url(#txt)" filter="url(#glow)">TIGER_DEVELOPER</text>
+  </g>
+  <text x="64" y="190" font-family="Consolas, 'Courier New', monospace" font-size="22" fill="#94a3b8">&gt; identity: <tspan fill="#f59e0b">[classified]</tspan>  ·  location: <tspan fill="#f59e0b">[unknown]</tspan></text>
+  <text x="64" y="228" font-family="Consolas, 'Courier New', monospace" font-size="22" fill="#94a3b8">&gt; status: <tspan fill="#22d3ee">building in the dark</tspan><tspan class="cursor" fill="#22d3ee">_</tspan></text>
+
+  <rect width="1200" height="300" fill="url(#scan)"/>
+</svg>
