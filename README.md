@@ -1,9 +1,5 @@
 <p align="center">
-  <a href="https://the-tiger-dev.github.io"><img src="assets/header.webp" alt="TIGER_DEVELOPER" width="100%"></a>
-</p>
-
-<p align="center">
-  <a href="https://the-tiger-dev.github.io"><img src="https://img.shields.io/badge/%F0%9F%90%85%20WAKE%20THE%20TIGER-the--tiger--dev.github.io-f59e0b?style=for-the-badge&labelColor=0e1117" alt="Wake the tiger"></a>
+  <img src="assets/header.webp" alt="TIGER_DEVELOPER" width="100%">
 </p>
 
 <p align="center">
