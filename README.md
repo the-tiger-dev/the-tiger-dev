@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Vgauta">
+  <a href="https://github.com/the-tiger-dev">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=Web+%C2%B7+App+%C2%B7+Full-stack+developer;AI+tools+builder;I+write+code.+The+code+speaks.;Nobody+knows+who+I+am.+That's+the+point." alt="typing">
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Vgauta&color=0e1117&style=for-the-badge&label=SIGHTINGS" alt="profile views">
+  <img src="https://komarev.com/ghpvc/?username=the-tiger-dev&color=0e1117&style=for-the-badge&label=SIGHTINGS" alt="profile views">
   <img src="https://img.shields.io/badge/IDENTITY-CLASSIFIED-f59e0b?style=for-the-badge&labelColor=0e1117" alt="identity classified">
   <img src="https://img.shields.io/badge/MODE-STEALTH-a78bfa?style=for-the-badge&labelColor=0e1117" alt="stealth">
 </p>
@@ -59,14 +59,14 @@ $ echo $MOTTO
 <tr>
 <td width="50%" valign="top">
 
-### 📈 [nifty-options-alerts](https://github.com/Vgauta/nifty-options-alerts)
+### 📈 [nifty-options-alerts](https://github.com/the-tiger-dev/nifty-options-alerts)
 A Claude skill that reads a NIFTY / BANK NIFTY chart and replies with `NO TRADE` or a CE / PE setup. It covers 40+ chart and candle patterns, EMA, VWAP, Supertrend, RSI and CPR.<br>
 <sub>Python · Claude Skills · Technical analysis · Educational, not investment advice</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 🎬 [clip-arena-engine](https://github.com/Vgauta/clip-arena-engine)
+### 🎬 [clip-arena-engine](https://github.com/the-tiger-dev/clip-arena-engine)
 <sub>Details redacted. Open the file to find out.</sub>
 
 </td>
@@ -76,11 +76,11 @@ A Claude skill that reads a NIFTY / BANK NIFTY chart and replies with `NO TRADE`
 ## 📡 Signal Intercepts
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Vgauta&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0e1117&title_color=22d3ee&icon_color=f59e0b&text_color=c9d1d9&count_private=true" alt="stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vgauta&layout=compact&hide_border=true&theme=tokyonight&bg_color=0e1117&title_color=22d3ee&text_color=c9d1d9" alt="top languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=the-tiger-dev&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0e1117&title_color=22d3ee&icon_color=f59e0b&text_color=c9d1d9&count_private=true" alt="stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=the-tiger-dev&layout=compact&hide_border=true&theme=tokyonight&bg_color=0e1117&title_color=22d3ee&text_color=c9d1d9" alt="top languages">
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Vgauta&theme=tokyonight&hide_border=true&background=0E1117&ring=F59E0B&fire=F59E0B&currStreakLabel=22D3EE" alt="streak">
+  <img src="https://streak-stats.demolab.com?user=the-tiger-dev&theme=tokyonight&hide_border=true&background=0E1117&ring=F59E0B&fire=F59E0B&currStreakLabel=22D3EE" alt="streak">
 </p>
 
 ---
