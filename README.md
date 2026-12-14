@@ -82,9 +82,6 @@ A Claude skill that reads a NIFTY / BANK NIFTY chart and replies with `NO TRADE`
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Vgauta&theme=tokyonight&hide_border=true&background=0E1117&ring=F59E0B&fire=F59E0B&currStreakLabel=22D3EE" alt="streak">
 </p>
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Vgauta&bg_color=0e1117&color=22d3ee&line=a78bfa&point=f59e0b&area=true&hide_border=true" alt="activity graph">
-</p>
 
 ---
 
